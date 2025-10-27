@@ -1,0 +1,74 @@
+{
+  "_.code": "ta",
+  "_.name": "தமிழ் (ta)",
+
+  "globals.terms.language": "மொழி | மொழிகள்",
+  "globals.terms.timezone": "நேர மண்டலம் | நேர மண்டலங்கள்",
+  "globals.terms.user": "பயனர் | பயனர்கள்",
+  "globals.terms.contact": "தொடர்பு | தொடர்புகள்",
+  "globals.terms.agent": "முகவர் | முகவர்கள்",
+  "globals.terms.team": "குழு | குழுக்கள்",
+  "globals.terms.message": "செய்தி | செய்திகள்",
+  "globals.terms.conversation": "உரையாடல் | உரையாடல்கள்",
+  "globals.terms.inbox": "இன்பாக்ஸ் | இன்பாக்ஸ்கள்",
+  "globals.terms.dashboard": "டாஷ்போர்டு | டாஷ்போர்டுகள்",
+  "globals.terms.tag": "குறிச்சொல் | குறிச்சொற்கள்",
+  "globals.terms.search": "தேடு",
+  "globals.terms.loading": "ஏற்றுகிறது...",
+  "globals.terms.email": "மின்னஞ்சல் | மின்னஞ்சல்கள்",
+  "globals.terms.password": "கடவுச்சொல் | கடவுச்சொற்கள்",
+  "globals.terms.name": "பெயர் | பெயர்கள்",
+  "globals.terms.status": "நிலை | நிலைகள்",
+  "globals.terms.rootURL": "ரூட் URL",
+
+  "globals.messages.save": "சேமி",
+  "globals.messages.cancel": "ரத்துசெய்",
+  "globals.messages.delete": "{name} அழி",
+  "globals.messages.create": "{name} உருவாக்கு",
+  "globals.messages.edit": "{name} திருத்து",
+  "globals.messages.update": "{name} புதுப்பி",
+  "globals.messages.send": "{name} அனுப்பு",
+  "globals.messages.updatedSuccessfully": "{name} வெற்றிகரமாக புதுப்பிக்கப்பட்டது",
+  "globals.messages.savedSuccessfully": "{name} வெற்றிகரமாக சேமிக்கப்பட்டது",
+
+  "auth.signIn": "உங்கள் கணக்கில் உள்நுழைக",
+  "auth.enterEmail": "உங்கள் மின்னஞ்சலை உள்ளிடவும்",
+  "auth.enterPassword": "உங்கள் கடவுச்சொல்லை உள்ளிடவும்",
+  "auth.signInButton": "உள்நுழைக",
+  "auth.forgotPassword": "கடவுச்சொல்லை மறந்துவிட்டீர்களா?",
+  "auth.invalidEmail": "தவறான மின்னஞ்சல் முகவரி.",
+  "auth.loggingIn": "உள்நுழைகிறது...",
+
+  "user.invalidEmailPassword": "தவறான மின்னஞ்சல் அல்லது கடவுச்சொல்.",
+
+  "conversation.placeholder": "இடது பேனலில் இருந்து ஒரு உரையாடலைத் தேர்ந்தெடுக்கவும்.",
+  "conversation.noConversationsFound": "உரையாடல்கள் எதுவும் கிடைக்கவில்லை",
+  "conversation.tryAdjustingFilters": "வடிகட்டிகளை மாற்றி முயற்சிக்கவும்",
+
+  "navigation.logout": "வெளியேறு",
+  "navigation.darkMode": "இருண்ட பயன்முறை",
+
+  "admin.general.siteName": "தளத்தின் பெயர்",
+  "admin.general.siteName.description": "உங்கள் ஆதரவு மேசையின் பெயர்.",
+  "admin.general.language.placeholder": "மொழியைத் தேர்ந்தெடுக்கவும்",
+  "admin.general.language.description": "உங்கள் ஆதரவு மேசையின் இயல்புநிலை மொழி.",
+  "admin.general.timezone.placeholder": "நேர மண்டலத்தைத் தேர்ந்தெடுக்கவும்",
+  "admin.general.timezone.description": "உங்கள் ஆதரவு மேசையின் இயல்புநிலை நேர மண்டலம்.",
+  "admin.general.businessHours.placeholder": "வணிக நேரத்தைத் தேர்ந்தெடுக்கவும்",
+  "admin.general.businessHours.description": "இயல்புநிலை வணிக நேரங்கள்.",
+  "admin.general.rootURL.description": "பயன்பாட்டின் ரூட் URL. (கடைசியில் ஸ்லாஷ் இல்லாமல்)",
+  "admin.general.faviconURL": "ஃபெவிகான் URL",
+  "admin.general.logoURL": "லோகோ URL",
+
+  "admin.inbox.imapConfig": "IMAP கட்டமைப்பு",
+  "admin.inbox.smtpConfig": "SMTP கட்டமைப்பு",
+
+  "admin.role.roles.manage": "பாத்திரங்களை மேலாண்மை செய்",
+  "admin.role.users.manage": "பயனர்களை மேலாண்மை செய்",
+
+  "report.chart.title": "உரையாடல் போக்குகள்",
+  "report.sla.cardTitle": "SLA செயல்திறன் (கடைசி {days} நாட்கள்)",
+
+  "search.noResultsForQuery": "`{query}` தேடலில் முடிவுகள் இல்லை. வேறொரு தேடல் சொற்றொடரை முயற்சிக்கவும்.",
+  "search.minQueryLength": "தேட இன்னும் குறைந்தது {length} எழுத்துகள் உள்ளிடவும்."
+}
